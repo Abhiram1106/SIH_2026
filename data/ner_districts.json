@@ -1,0 +1,109 @@
+{
+  "districts": [
+    {
+      "id": "Aizawl",
+      "name": "Aizawl",
+      "state": "Mizoram",
+      "state_full": "Mizoram (53.1% Susceptibility — Rank 2 in India)",
+      "center": [23.7430, 92.7240],
+      "zoom": 13,
+      "lifeline_corridor": "NH-54 / Sairang & Durtlang Ridge",
+      "susceptibility_tier": "CRITICAL",
+      "annual_rainfall_mm": 2150,
+      "geology": "Tertiary Surma Shale & Siltstone",
+      "active_gsi_forecast": true
+    },
+    {
+      "id": "Kohima",
+      "name": "Kohima",
+      "state": "Nagaland",
+      "state_full": "Nagaland (55.0% Susceptibility — Rank 1 in India)",
+      "center": [25.6751, 94.1086],
+      "zoom": 13,
+      "lifeline_corridor": "NH-29 Dimapur - Kohima - Imphal Lifeline",
+      "susceptibility_tier": "CRITICAL",
+      "annual_rainfall_mm": 1980,
+      "geology": "Disang Shale Formation (Highly Weathered)",
+      "active_gsi_forecast": true
+    },
+    {
+      "id": "Gangtok",
+      "name": "Gangtok",
+      "state": "Sikkim",
+      "state_full": "Sikkim (Eastern Himalaya Sinking Zone)",
+      "center": [27.3389, 88.6065],
+      "zoom": 13,
+      "lifeline_corridor": "NH-10 Sevoke - Teesta - Gangtok Lifeline",
+      "susceptibility_tier": "CRITICAL",
+      "annual_rainfall_mm": 3500,
+      "geology": "Daling Mica Schist & Gneiss Thrust Belt",
+      "active_gsi_forecast": true
+    },
+    {
+      "id": "Shillong",
+      "name": "Shillong",
+      "state": "Meghalaya",
+      "state_full": "Meghalaya (High Precipitation Plateau)",
+      "center": [25.5788, 91.8933],
+      "zoom": 13,
+      "lifeline_corridor": "NH-6 Umiam - Shillong - Jowai Corridor",
+      "susceptibility_tier": "HIGH",
+      "annual_rainfall_mm": 2400,
+      "geology": "Shillong Plateau Quartzite & Phyllite",
+      "active_gsi_forecast": true
+    },
+    {
+      "id": "Silchar",
+      "name": "Silchar / Barak Valley",
+      "state": "Assam",
+      "state_full": "Assam (Barak Valley Gateway)",
+      "center": [24.8333, 92.7789],
+      "zoom": 13,
+      "lifeline_corridor": "NH-27 / NH-37 East-West Mountain Corridor",
+      "susceptibility_tier": "HIGH",
+      "annual_rainfall_mm": 3100,
+      "geology": "Alluvial Valley bounded by Tertiary Slopes",
+      "active_gsi_forecast": false
+    },
+    {
+      "id": "Tawang",
+      "name": "Tawang",
+      "state": "Arunachal Pradesh",
+      "state_full": "Arunachal Pradesh (High Altitude Border Lifeline)",
+      "center": [27.5860, 91.8590],
+      "zoom": 12,
+      "lifeline_corridor": "BCT Road / Sela Tunnel - Tawang Axis",
+      "susceptibility_tier": "CRITICAL",
+      "annual_rainfall_mm": 1750,
+      "geology": "Central Crystalline Gneiss & Granitoid Slopes",
+      "active_gsi_forecast": true
+    },
+    {
+      "id": "Imphal",
+      "name": "Imphal",
+      "state": "Manipur",
+      "state_full": "Manipur (Western Mountain Highway)",
+      "center": [24.8170, 93.9368],
+      "zoom": 13,
+      "lifeline_corridor": "NH-37 Jiribam - Noney - Imphal Mountain Road",
+      "susceptibility_tier": "CRITICAL",
+      "annual_rainfall_mm": 1600,
+      "geology": "Ophiolite Belt & Disang Terrane",
+      "active_gsi_forecast": true
+    },
+    {
+      "id": "Agartala",
+      "name": "Agartala",
+      "state": "Tripura",
+      "state_full": "Tripura (Inter-State Link)",
+      "center": [23.8315, 91.2868],
+      "zoom": 13,
+      "lifeline_corridor": "NH-8 Assam - Agartala Arterial Route",
+      "susceptibility_tier": "MODERATE",
+      "annual_rainfall_mm": 2200,
+      "geology": "Anticlinal Ridge Sandstone & Clay",
+      "active_gsi_forecast": false
+    }
+  ]
+}
+

@@ -1,0 +1,16 @@
+{
+  "name": "sih26002-ner-accessibility-intelligence",
+  "version": "1.0.0",
+  "description": "AI-Based Smart Logistics and Accessibility Intelligence Platform for North Eastern Region (NER)",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev:ml": "python ml_service/app/main.py",
+    "build": "npm --prefix client run build",
+    "install:all": "npm install --prefix server && npm install --prefix client && python -m pip install -r ml_service/requirements.txt"
+  },
+  "keywords": ["sih2026", "mdoner", "quantum-routing", "shap", "landslide-prediction", "aizawl"],
+  "author": "Amateurish Developers",
+  "license": "MIT"
+}
+

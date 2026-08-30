@@ -1,0 +1,214 @@
+{
+  "Kohima": [
+    {
+      "osm_way_id": "way_khm_nh29_01",
+      "name": "NH-29 Dzüdza Sinking Zone Lifeline",
+      "district": "Kohima",
+      "road_class": "primary",
+      "slope_deg": 42.0,
+      "historical_landslide_density": 0.94,
+      "baseline_rainfall_mm": 16.0,
+      "elevation_m": 1444,
+      "length_km": 6.2,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [94.0950, 25.6600],
+          [94.1020, 25.6680],
+          [94.1086, 25.6751],
+          [94.1160, 25.6820],
+          [94.1220, 25.6900]
+        ]
+      }
+    },
+    {
+      "osm_way_id": "way_khm_bypass_02",
+      "name": "Kohima North Bypass (Jakhama Ridge Link)",
+      "district": "Kohima",
+      "road_class": "secondary",
+      "slope_deg": 28.5,
+      "historical_landslide_density": 0.38,
+      "baseline_rainfall_mm": 11.0,
+      "elevation_m": 1520,
+      "length_km": 7.5,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [94.0950, 25.6600],
+          [94.0880, 25.6720],
+          [94.0940, 25.6850],
+          [94.1220, 25.6900]
+        ]
+      }
+    },
+    {
+      "osm_way_id": "way_khm_pfutsero_03",
+      "name": "Kohima - Pfütsero Eastern Hill Road",
+      "district": "Kohima",
+      "road_class": "secondary",
+      "slope_deg": 36.0,
+      "historical_landslide_density": 0.72,
+      "baseline_rainfall_mm": 14.0,
+      "elevation_m": 1680,
+      "length_km": 5.4,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [94.1086, 25.6751],
+          [94.1180, 25.6710],
+          [94.1290, 25.6640],
+          [94.1380, 25.6580]
+        ]
+      }
+    }
+  ],
+  "Gangtok": [
+    {
+      "osm_way_id": "way_gtk_nh10_01",
+      "name": "NH-10 Teesta River Landslide Chokepoint (29th Mile)",
+      "district": "Gangtok",
+      "road_class": "primary",
+      "slope_deg": 49.5,
+      "historical_landslide_density": 0.98,
+      "baseline_rainfall_mm": 24.0,
+      "elevation_m": 850,
+      "length_km": 8.1,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [88.5820, 27.3150],
+          [88.5910, 27.3240],
+          [88.6065, 27.3389],
+          [88.6180, 27.3510]
+        ]
+      }
+    },
+    {
+      "osm_way_id": "way_gtk_lava_bypass_02",
+      "name": "Lava - Reshi Alternate Quantum Bypass Corridor",
+      "district": "Gangtok",
+      "road_class": "secondary",
+      "slope_deg": 31.0,
+      "historical_landslide_density": 0.42,
+      "baseline_rainfall_mm": 15.0,
+      "elevation_m": 1780,
+      "length_km": 14.5,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [88.5820, 27.3150],
+          [88.5990, 27.3020],
+          [88.6250, 27.3180],
+          [88.6180, 27.3510]
+        ]
+      }
+    },
+    {
+      "osm_way_id": "way_gtk_rumtek_03",
+      "name": "Rumtek - Ranipool Valley Arterial",
+      "district": "Gangtok",
+      "road_class": "tertiary",
+      "slope_deg": 26.0,
+      "historical_landslide_density": 0.35,
+      "baseline_rainfall_mm": 12.0,
+      "elevation_m": 1200,
+      "length_km": 6.8,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [88.5820, 27.3150],
+          [88.5750, 27.3280],
+          [88.5890, 27.3390],
+          [88.6065, 27.3389]
+        ]
+      }
+    }
+  ],
+  "Shillong": [
+    {
+      "osm_way_id": "way_shl_nh6_01",
+      "name": "NH-6 Umiam Lake Escarpment Road",
+      "district": "Shillong",
+      "road_class": "primary",
+      "slope_deg": 34.0,
+      "historical_landslide_density": 0.78,
+      "baseline_rainfall_mm": 28.0,
+      "elevation_m": 1496,
+      "length_km": 7.2,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [91.8750, 25.6200],
+          [91.8840, 25.6020],
+          [91.8933, 25.5788],
+          [91.9050, 25.5610]
+        ]
+      }
+    },
+    {
+      "osm_way_id": "way_shl_sohra_02",
+      "name": "Shillong - Cherrapunji High-Precipitation Route",
+      "district": "Shillong",
+      "road_class": "secondary",
+      "slope_deg": 41.0,
+      "historical_landslide_density": 0.86,
+      "baseline_rainfall_mm": 45.0,
+      "elevation_m": 1620,
+      "length_km": 9.4,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [91.8933, 25.5788],
+          [91.8810, 25.5420],
+          [91.8650, 25.5100],
+          [91.8490, 25.4750]
+        ]
+      }
+    }
+  ],
+  "Tawang": [
+    {
+      "osm_way_id": "way_twg_sela_01",
+      "name": "Sela Pass - Tawang Strategic Military Lifeline (13,700 ft)",
+      "district": "Tawang",
+      "road_class": "primary",
+      "slope_deg": 46.0,
+      "historical_landslide_density": 0.91,
+      "baseline_rainfall_mm": 18.0,
+      "elevation_m": 4170,
+      "length_km": 12.0,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [91.8200, 27.5300],
+          [91.8390, 27.5580],
+          [91.8590, 27.5860],
+          [91.8820, 27.6100]
+        ]
+      }
+    }
+  ],
+  "Imphal": [
+    {
+      "osm_way_id": "way_imp_nh37_01",
+      "name": "NH-37 Noney - Tupul Mountain Corridor (Jiribam Lifeline)",
+      "district": "Imphal",
+      "road_class": "primary",
+      "slope_deg": 45.0,
+      "historical_landslide_density": 0.95,
+      "baseline_rainfall_mm": 20.0,
+      "elevation_m": 1120,
+      "length_km": 8.6,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [93.8800, 24.7900],
+          [93.9050, 24.8050],
+          [93.9368, 24.8170],
+          [93.9650, 24.8320]
+        ]
+      }
+    }
+  ]
+}
+
